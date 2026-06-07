@@ -1,3 +1,4 @@
 # edstar
-This is my first Git repository
-author- sagnic sarkar.
+This is my first Git repository.
+<br>
+Author- sagnic sarkar.
